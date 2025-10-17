@@ -1,29 +1,25 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # Ignore all node_modules folders anywhere
 **/node_modules/
-/.pnp
+.pnp
 .pnp.js
 
-# testing
+# Ignore coverage/testing
 /coverage
 
-# production
-/build
+# Ignore Electron/React build outputs
+thumbs-zips-generator/build/
+thumbs-zips-generator/dist/
+*.exe
+*.zip
 
-# misc
+# Ignore misc/system files
 .DS_Store
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
+# Ignore npm/yarn logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-dist/
-build/
-*.exe
-*.zip
-
