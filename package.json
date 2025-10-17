@@ -1,0 +1,44 @@
+{
+  "name": "thumb-zip-generator",
+  "version": "1.0.0",
+  "main": "main.js",
+  "author": "Your Name",
+  "description": "Tool to generate thumbs and zips from folders",
+  "scripts": {
+    "postinstall": "puppeteer install",
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "puppeteer": "^24.11.2",
+    "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.yourcompany.thumbgenerator",
+    "productName": "Thumb Generator",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "generate-thumbs.js",
+      "thumbs-zips-generator/build/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": false
+    }
+  }
+}
