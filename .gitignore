@@ -8,7 +8,7 @@
 
 # Ignore Electron/React build outputs
 thumbs-zips-generator/build/
-thumbs-zips-generator/dist/
+/dist/
 *.exe
 *.zip
 
